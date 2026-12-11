@@ -1,1 +1,0 @@
-Ujjwal Trade Impex static website. Extract the ZIP and upload all files and the assets folder together to your hosting public root. Homepage: index.html. Other pages: service.html, product.html, contact.html. Product images are illustrative; shop-front photo is supplied by the user.
